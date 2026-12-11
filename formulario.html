@@ -1,25 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="formulario.css">
 </head>
-<body>
-    
-    <h1>Solicitud de información</h1>
-    <p>Completa el formulario y nos pondremos en contacto contigo.</p>
-    <p>Escriba su nombre : <input type="text" name="nombre" placeholder="Nerea" required> <br>
-    <p>Escriba su primer apellido : <input type="text" name="ape1" placeholder="Varela" required> <br>
-    <p>Escriba su segundo apellido : <input type="text" name="ape2" placeholder="Hernández" required> <br>
-    <p>Indique su correo electrónico: <input type="email" name="email" placeholder="ejemplo@correo.com" required></p> <br>
-    <p>Indique su número de teléfono: <input type="tel" name="tel" placeholder="722631330">   </p>
 
-    <p>Seleccione su sexo: <input type="radio" name="sexo">Hombre <input type="radio" name="sexo">Mujer </p>
-    <p>Indique su ciudad de nacimiento: <input type="text" name="ciudad" placeholder="Ourense" ></p>
-    <p>Exponga el motivo de la solicitud y qué tipo de información solicita: <textarea cols="50" rows="3"> </textarea></p>
-    <button type="submit">Enviar</button>
+<body>
+
+    <div class="container">
+
+        <div class="formulario1">
+            <h1>Solicitud de información</h1>
+            <p>Completa el formulario y nos pondremos en contacto contigo.</p>
+            <p>Escriba su nombre : <input type="text" name="nombre" placeholder="Nerea" required> <br>
+            <p>Escriba su primer apellido : <input type="text" name="ape1" placeholder="Varela" required> <br>
+            <p>Escriba su segundo apellido : <input type="text" name="ape2" placeholder="Hernández" required> <br>
+            <p>Indique su correo electrónico: <input type="email" name="email" placeholder="ejemplo@correo.com"
+                    required></p> <br>
+            <p>Indique su número de teléfono: <input type="tel" name="tel" placeholder="722631330"> </p>
+            <p>Seleccione su sexo: <input type="radio" name="sexo">Hombre <input type="radio" name="sexo">Mujer </p>
+            <p>Indique su ciudad de nacimiento: <input type="text" name="ciudad" placeholder="Ourense"></p>
+            <p>Exponga el motivo de la solicitud y qué tipo de información solicita: <textarea cols="50"
+                    rows="3"> </textarea></p>
+            <button type="submit">Enviar</button>
+        </div>
+
+        <div class="formulario2">
+            <h1>Inicio de sesión</h1>
+            <p> Introduzca su nombre de usuario y contraseña para iniciar sesión.</p>
+            <p>Nombre de usuario: <input type="text" placeholder="marta89"></p>
+            <p>Contraseña: <input type="text" placeholder="**********"></p>
+            <button type="submit">Enviar</button> <br>
+            <img src="imagenes/iniciosesion.jpeg" alt="Imagen inicio de sesión">
+        </div>
+
+    </div>
 
 </body>
+
 </html>
