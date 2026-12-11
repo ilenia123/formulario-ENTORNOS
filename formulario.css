@@ -6,10 +6,10 @@ body{
 }
 
 h1{
-color: white;
-font-family: 'Times New Roman', Times, serif;
-font-size: 50px;
-text-decoration-line: underline;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    text-decoration-line: underline;
 }
 
 input{
@@ -22,8 +22,8 @@ input{
 button{
 
 
-color: black
-padding: 8px 18px;
-border-radius: 6px;
+    color: black;
+    padding: 8px 18px;
+    border-radius: 6px;
 
 }
