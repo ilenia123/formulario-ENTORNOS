@@ -1,0 +1,29 @@
+
+body{
+
+    background: rgb(211, 114, 195);
+
+}
+
+h1{
+color: white;
+font-family: 'Times New Roman', Times, serif;
+font-size: 50px;
+text-decoration-line: underline;
+}
+
+input{
+
+    border: 1px solid #d47ca5;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+button{
+
+
+color: black
+padding: 8px 18px;
+border-radius: 6px;
+
+}
